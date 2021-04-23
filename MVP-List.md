@@ -1,5 +1,5 @@
 # MVP List
-_Renbnb_, an Airbnb clone, is a single page application that allows users to host and rent homes. 
+_Renbnb_, an Airbnb clone, is a single page application built on React/Redux that allows users to host and rent homes. 
 
 ## 1. New Account Creation, Login, and Demo Login
 - Users can sign up, sign in, and log out.
