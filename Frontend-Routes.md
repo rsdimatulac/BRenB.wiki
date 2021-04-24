@@ -1,4 +1,5 @@
 # Frontend Routes
+- This web app uses the following Frontend routes to render multiple pages of the app.
 
 ## Home Page
 ### `/`
