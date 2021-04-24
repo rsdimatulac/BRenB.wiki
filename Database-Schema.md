@@ -1,3 +1,5 @@
+[[/images/BRenB.png|Database Schema]]
+
 # **Database Schema**
 
 ### `users`
