@@ -46,6 +46,19 @@
 - A `listing` **belongsTo** a `user`
 - A `listing` **hasMany** `reviews`
 - A `listing` **hasMany** `bookings`
+- A `listing` **hasMany** `images`
+
+### `images`
+| column name      | data type    | details                        |
+|------------------|--------------|--------------------------------|
+| `id`             | integer      | not null, primary key          |
+| `listing_id`     | integer      | not null, foreign key          |
+| `url`            | text         | not null                       |
+| `created_at`     | datetime     | not null                       |
+| `updated_at`     | datetime     | not null                       |
+
+* `listing_id` references `listings(id)`
+- An `image` **belongsTo** a `listing`
 
 ### `bookings`
 | column name   | data type | details                        |
@@ -78,5 +91,7 @@
 * `listing_id` references `listings(id)`
 - A `review` **belongsTo** a `user`
 - A `review` **belongsTo** a `listing`
+
+
 
 
