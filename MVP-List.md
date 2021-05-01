@@ -30,8 +30,8 @@ _BRenB_, an Airbnb clone, is a single page application built on React/Redux that
 - Users can search by date range for available listings
 
 ## 2. User Profile
-- Logged in Users can see their profile information (name, about section, and a follow button). 
-- Logged in Users can see all the stories that they have created, ordered by most recent. 
+- Logged in users can see their profile information. 
+- Logged in users can see all the bookings ordered by check in date. 
 
 ## 3. Messaging
 - Logged in users can message the host.
