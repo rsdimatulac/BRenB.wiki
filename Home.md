@@ -1,6 +1,6 @@
 # Welcome to the BRenB Wiki!
 
-_BRenB_, an [Airbnb](https://airbnb.com/) clone, is a single page application built on React/Redux that allows users to host and rent homes.
+_BRenB_, an [Airbnb](https://airbnb.com/) clone, is a single page application built on React/Redux that allows users to host and rent homes. Users can view browse, create, and cancel bookings on their profile page.
 
 ## [MVP List](https://github.com/rsdimatulac/BRenB/wiki/MVP-List)
 List of features needed for the minimum viable product(MVP).
@@ -13,5 +13,9 @@ API routes will be used by the frontend for accessing the database from the back
 
 ## [Frontend Routes](https://github.com/rsdimatulac/BRenB/wiki/Frontend-Routes)
 Routes that return a page that the user can interact with.
+
+## [React Components](https://github.com/rsdimatulac/BRenB/wiki/React-Components)
+List of React components rendered on this application.
+
 
 
